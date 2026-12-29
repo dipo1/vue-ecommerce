@@ -2,6 +2,8 @@
 
 A small electrical shop built with Vue 3, Vue Router and Pinia: catalogue, search, basket and checkout.
 
+**Try it:** https://dipo1.github.io/vue-ecommerce/
+
 The layout goes back to an HTML shop template I made in 2020. This is a 2026 rebuild of it in Vue, with a new catalogue and drawings.
 
 - Search in one category or in all, filters, sorting, pages, and a grid or list view
